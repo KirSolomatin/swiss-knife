@@ -8,7 +8,7 @@ namespace SwissKnife.Conversion
     {
         public static void Run()
         {
-            //Empty variable to store phrase after translation
+            //Empty variable to store phrase after conversion
             string reversedResult = "";
 
             Console.Write("Nombre décimal : ");
@@ -22,12 +22,12 @@ namespace SwissKnife.Conversion
             {
                 while (number > 15)
                 {
-                    reversedResult += number % 2;
+                    reversedResult += DecimalHexDictionary.DecimalHex[Convert.ToString(number % 16)];
 
-                    number = number / 2;
+                    number = number / 16;
                 }
 
-                reversedResult += number;
+                reversedResult += DecimalHexDictionary.DecimalHex[Convert.ToString(number)];
 
                 string finalResult = "";
 
