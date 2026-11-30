@@ -27,7 +27,7 @@ namespace SwissKnife.Conversion
 
             bool choiceIsValide = int.TryParse(Console.ReadLine(), out choice);
 
-            if (choice > 0 && choice < 8)
+            if (choice > 0 && choice <= 8)
             {
                 switch (choice)
                 {
@@ -39,6 +39,9 @@ namespace SwissKnife.Conversion
                         break;
                     case 7:
                         DecimalHex.Run();
+                        break;
+                    case 8:
+                        HexDecimal.Run();
                         break;
                 }
             }
