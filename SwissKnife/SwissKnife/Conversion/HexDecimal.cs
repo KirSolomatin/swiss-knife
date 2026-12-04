@@ -18,7 +18,7 @@ namespace SwissKnife.Conversion
             string number = Console.ReadLine().ToLower();
             if (Regex.IsMatch(number, @"^[a-f0-9]+$"))
             {
-                //We multiply each digit of the binary number by the corresponding power of two
+                //We multiply each digit of the octal number by the corresponding power of two
                 for (int i = 0; i < number.Length; i++)
                 {
                     //We subtract 48 if character is number from 0 to 9 or 91 if it's a letter
