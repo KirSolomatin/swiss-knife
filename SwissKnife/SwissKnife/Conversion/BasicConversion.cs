@@ -46,6 +46,9 @@ namespace SwissKnife.Conversion
                     case 5:
                         BinaryOctal.Run();
                         break;
+                    case 6:
+                        OctalBinary.Run();
+                        break;
                     case 7:
                         DecimalHex.Run();
                         break;
