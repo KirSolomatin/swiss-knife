@@ -43,6 +43,10 @@ namespace SwissKnife
                         BasicConversion.Rune();
                         active = false;
                         break;
+                    case "4":
+                        BasicConversion.Rune();
+                        active = false;
+                        break;
                     default:
                         Console.WriteLine("Choix invalide");
                         Console.ReadKey();
