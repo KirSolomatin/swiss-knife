@@ -1,4 +1,5 @@
 ﻿using SwissKnife.Conversion;
+using SwissKnife.Encryption;
 using SwissKnife.TextMorse;
 using System;
 using System.Collections.Generic;
@@ -21,7 +22,7 @@ namespace SwissKnife
                 Console.WriteLine("1.Texte => Morse"); //Translate from text to morse
                 Console.WriteLine("2.Morse => Texte"); //Translate from morse to text
                 Console.WriteLine("3.Conversion de bases");
-                Console.WriteLine("4. (à venir)");
+                Console.WriteLine("4.Stéganographie");
                 Console.WriteLine("0.Quitter");
                 Console.Write("Votre choix : ");
 
@@ -40,11 +41,11 @@ namespace SwissKnife
                         active = false;
                         break;
                     case "3":
-                        BasicConversion.Rune();
+                        BasicConversion.Run();
                         active = false;
                         break;
                     case "4":
-                        BasicConversion.Rune();
+                        EncryptionMenu.Run();
                         active = false;
                         break;
                     default:

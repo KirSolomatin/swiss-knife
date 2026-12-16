@@ -7,7 +7,7 @@ namespace SwissKnife.Conversion
 {
     public static class BasicConversion
     {
-        public static void Rune()
+        public static void Run()
         {
             Console.WriteLine("=== Conversion de bases ===");
 
