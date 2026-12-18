@@ -27,6 +27,9 @@ namespace SwissKnife.Encryption
                     case 1:
                         MessageEncryption.Run();
                         break;
+                    case 2:
+                        MessageDecryption.Run();
+                        break;
                 }
             }
         }
