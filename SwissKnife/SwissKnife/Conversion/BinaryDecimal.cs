@@ -44,7 +44,9 @@ namespace SwissKnife.Conversion
 
             if(!numberIsBinary)
             {
+                Console.ForegroundColor = ConsoleColor.Red;
                 Console.WriteLine("Ce n'est pas un nombre binaire");
+                Console.ForegroundColor = ConsoleColor.White;
             }
         }
     }

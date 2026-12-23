@@ -36,7 +36,9 @@ namespace SwissKnife.Encryption
                 }
                 catch
                 {
+                    Console.ForegroundColor = ConsoleColor.Red;
                     Console.WriteLine("Veuillez saisir un nombre");
+                    Console.ForegroundColor = ConsoleColor.White;
                 }
             }
 

@@ -41,7 +41,9 @@ namespace SwissKnife.Conversion
             }
             else
             {
+                Console.ForegroundColor = ConsoleColor.Red;
                 Console.WriteLine("Votre nombre ne doit pas contenir les lettres");
+                Console.ForegroundColor = ConsoleColor.White;
             }
 
         }

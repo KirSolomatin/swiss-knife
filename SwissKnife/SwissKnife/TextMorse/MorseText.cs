@@ -24,7 +24,9 @@ namespace SwissKnife.TextMorse
                 }
                 catch
                 {
+                    Console.ForegroundColor = ConsoleColor.Red;
                     Console.WriteLine("Veuillez saisir une valeur correcte.\n");
+                    Console.ForegroundColor = ConsoleColor.White;
                 }
             }
         }

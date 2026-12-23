@@ -35,7 +35,9 @@ namespace SwissKnife.Conversion
 
             else
             {
+                Console.ForegroundColor = ConsoleColor.Red;
                 Console.WriteLine("Ce n'est pas un nombre hexadécimal");
+                Console.ForegroundColor = ConsoleColor.White;
             }
         }
     }

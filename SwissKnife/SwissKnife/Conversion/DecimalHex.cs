@@ -20,7 +20,9 @@ namespace SwissKnife.Conversion
 
             while (!numberIsInt || number < 0)
             {
+                Console.ForegroundColor = ConsoleColor.Red;
                 Console.WriteLine("Votre nombre ne doit pas contenir les lettres et doit être un nombre positif");
+                Console.ForegroundColor = ConsoleColor.White;
                 Console.Write("Nombre décimal : ");
 
                 //Check if variable is int
