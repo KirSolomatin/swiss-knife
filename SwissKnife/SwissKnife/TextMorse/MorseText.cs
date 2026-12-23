@@ -8,13 +8,25 @@ namespace SwissKnife.TextMorse
     {
         public static void Run()
         {
-            Console.WriteLine("=== Morse → Texte ===");
-            Console.Write("Morse (. - espace /) : ");
+            bool isValid = false;
 
-            //Variable stores user's phrase, I add a space at the end of the phrase so that the last letter is also processed by the loop
-            string phrase = Console.ReadLine() + " ";
+            Console.WriteLine("=== Morse => Texte ===");
+            while (!isValid)
+            {
+                Console.Write("Morse (. - espace /) : ");
 
-            Console.WriteLine($"Résultat en Morse :{MorseToText(phrase)}");
+                string phrase = Console.ReadLine();
+
+                try
+                {
+                    Console.WriteLine($"Résultat en Texte : {MorseToText(phrase)}");
+                    isValid = true;
+                }
+                catch
+                {
+                    Console.WriteLine("Veuillez saisir une valeur correcte.\n");
+                }
+            }
         }
 
         public static string MorseToText(string morseText)
@@ -33,15 +45,15 @@ namespace SwissKnife.TextMorse
                 if (Convert.ToString(symbol) == " ")
                 {
                     //Try to find every symbol of user phrase in dictionary, convert to the text and add to the morseToText, which will be displayed
-                    try
+                    if (TextMorseDictionary.TextMorse.ContainsValue(oneLetter))
                     {
-                        morseToText += TextMorseDictionary.TextMorse.FirstOrDefault(x => x.Value == oneLetter).Key;
+                        morseToText += TextMorseDictionary.TextMorse.First(x => x.Value == oneLetter).Key;
                         oneLetter = "";
                     }
                     //Throw an error if the dictionary do not contain a symbol
-                    catch
+                    else
                     {
-                        throw new Exception("Veuillez saisir une valeur correcte");
+                        throw new Exception("Valeur incorrecte");
                     }
                 }
 
