@@ -18,30 +18,32 @@ namespace SwissKnife.Conversion
             //Check if variable is int
             bool numberIsInt = int.TryParse(Console.ReadLine(), out number);
 
-            if (numberIsInt)
+            while (!numberIsInt || number < 0)
             {
-                while (number > 15)
-                {
-                    reversedResult += DecimalHexDictionary.DecimalHex[Convert.ToString(number % 16)];
+                Console.WriteLine("Votre nombre ne doit pas contenir les lettres et doit être un nombre positif");
+                Console.Write("Nombre décimal : ");
 
-                    number = number / 16;
-                }
-
-                reversedResult += DecimalHexDictionary.DecimalHex[Convert.ToString(number)];
-
-                string finalResult = "";
-
-                for (int i = reversedResult.Length - 1; i >= 0; i--)
-                {
-                    finalResult += reversedResult[i];
-                }
-
-                Console.WriteLine($"Résultat : {finalResult}");
+                //Check if variable is int
+                numberIsInt = int.TryParse(Console.ReadLine(), out number);
             }
-            else
+
+            while (number > 15)
             {
-                Console.WriteLine("Votre nombre ne doit pas contenir les lettres");
+                reversedResult += DecimalHexDictionary.DecimalHex[Convert.ToString(number % 16)];
+
+                number = number / 16;
             }
+
+            reversedResult += DecimalHexDictionary.DecimalHex[Convert.ToString(number)];
+
+            string finalResult = "";
+
+            for (int i = reversedResult.Length - 1; i >= 0; i--)
+            {
+                finalResult += reversedResult[i];
+            }
+
+            Console.WriteLine($"Résultat : {finalResult}");
         }
     }
 }
