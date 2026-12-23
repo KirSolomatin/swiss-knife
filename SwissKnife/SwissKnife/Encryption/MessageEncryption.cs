@@ -98,12 +98,14 @@ namespace SwissKnife.Encryption
             if (File.Exists("../../../files/stegano.txt"))
             {
                 File.WriteAllText("../../../files/stegano.txt", messageToExport);
+                Console.WriteLine("Le fichier a été créé avec succès");
             }
             else
             {
                 Directory.CreateDirectory("../../../files/");
                 File.Create("../../../files/stegano.txt");
                 File.WriteAllText("../../../files/stegano.txt", messageToExport);
+                Console.WriteLine("Le fichier a été créé avec succès");
             }
         }
     }

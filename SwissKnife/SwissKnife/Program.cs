@@ -58,23 +58,28 @@ namespace SwissKnife
                 //The variable stores the user's input
                 string choice = Console.ReadLine();
 
-                switch(choice)
+                Console.WriteLine();
+
+                switch (choice)
                 {
                     //If user choiced 1 option
                     case "1":
                         TextMorse.TextMorse.Run();
-                        active = false;
+                        Console.WriteLine();
                         break;
                     case "2":
                         MorseText.Run();
-                        active = false;
+                        Console.WriteLine();
                         break;
                     case "3":
                         BasicConversion.Run();
-                        active = false;
+                        Console.WriteLine();
                         break;
                     case "4":
                         EncryptionMenu.Run();
+                        Console.WriteLine();
+                        break;
+                    case "0":
                         active = false;
                         break;
                     default:
